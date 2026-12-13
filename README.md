@@ -16,7 +16,7 @@
 |---|---|---|---|
 | **VisionCore** — видеоаналитика и ритейл-аудит | Python, InsightFace, OpenCV, PostgreSQL (pgvector) | Компьютерное зрение: распознавание лиц (мультиракурс), позывные, учёт визитов, ANPR-парковка, сверка касс с 1С | ✅ Этап 1 (MVP) |
 | **КЭДО** — кадровый электронный документооборот | 1С:ЗУП, ЭЦП (E-IMZO) | Кадровый документооборот + личный кабинет сотрудника (ESS), задел под On-Premise | 🚧 в работе |
-| **Ijara** — аренда жилья | NestJS, Next.js, Prisma, PostgreSQL, Redis, AI | Мобильное + веб приложение аренды квартир с AI-агентами | 🟢 live |
+| **Ijara** — аренда жилья | NestJS, Next.js, Prisma, PostgreSQL, Redis, AI | Мобильное + веб приложение аренды квартир с AI-агентами | 🟢 [live](https://ijara-one.vercel.app) |
 | **JobScout** — AI-поиск работы | Django, Python, краулеры | Мониторит Telegram/VK/HH, ловит вакансии по фразам «ищем», «открыта позиция» | 🟢 [live](https://job-scout-agent04072026.vercel.app) |
 | **BotRent** — аренда Telegram-ботов | Next.js 14, NestJS 10, Prisma, PostgreSQL, Redis | Платформа создания, управления и монетизации ботов | 🟢 [live](https://botrent-g69nou3oo-leon3854s-projects.vercel.app) |
 | **SaaS-фундамент** (multi-tenant) | микросервисы, billing, auth, notifications | Production-ready основа для SaaS | 🟢 [live](https://saas-foundation-kappa.vercel.app) |
