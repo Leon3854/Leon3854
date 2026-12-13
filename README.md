@@ -18,9 +18,9 @@
 | **КЭДО** — кадровый электронный документооборот | 1С:ЗУП, ЭЦП (E-IMZO) | Кадровый документооборот + личный кабинет сотрудника (ESS), задел под On-Premise | 🚧 в работе |
 | **Ijara** — аренда жилья | NestJS, Next.js, Prisma, PostgreSQL, Redis, AI | Мобильное + веб приложение аренды квартир с AI-агентами | 🟢 live |
 | **JobScout** — AI-поиск работы | Django, Python, краулеры | Мониторит Telegram/VK/HH, ловит вакансии по фразам «ищем», «открыта позиция» | 🟢 [live](https://job-scout-agent04072026.vercel.app) |
-| **BotRent** — аренда Telegram-ботов | Next.js 14, NestJS 10, Prisma, PostgreSQL, Redis | Платформа создания, управления и монетизации ботов | скоро |
-| **SaaS-фундамент** (multi-tenant) | микросервисы, billing, auth, notifications | Production-ready основа для SaaS | скоро |
-| **CyberSport Analytics** — B2B | real-time, ClickHouse, WebSockets | Предиктивная аналитика, живые линии и AI-скан драфтов (Dota 2 / CS2) | скоро |
+| **BotRent** — аренда Telegram-ботов | Next.js 14, NestJS 10, Prisma, PostgreSQL, Redis | Платформа создания, управления и монетизации ботов | 🟢 [live](https://botrent-g69nou3oo-leon3854s-projects.vercel.app) |
+| **SaaS-фундамент** (multi-tenant) | микросервисы, billing, auth, notifications | Production-ready основа для SaaS | 🟢 [live](https://saas-foundation-kappa.vercel.app) |
+| **CyberSport Analytics** — B2B | real-time, ClickHouse, WebSockets | Предиктивная аналитика, живые линии и AI-скан драфтов (Dota 2 / CS2) | 🟢 [live](https://cybersport-phi.vercel.app) |
 | **payment-core** | Node.js, MongoDB, Redis | Платёжный микросервис: счета, комиссии, HMAC webhook | — |
 | **notification-policy-engine** | TypeScript, Docker | Политики уведомлений с часовыми поясами | — |
 | **The-Box** | NestJS, Saga, RabbitMQ, Redis, gRPC | Микросервисное облачное хранилище файлов | — |
