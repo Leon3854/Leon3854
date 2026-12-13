@@ -1,20 +1,23 @@
 # 👋 Привет
 
-**Backend Developer** — Node.js · NestJS · микросервисы · Redis · RabbitMQ · PostgreSQL
+**Backend Developer · Python · 1С · Computer Vision** — Node.js · NestJS · Python · 1С · микросервисы · PostgreSQL (pgvector) · Redis · RabbitMQ
 
 ---
 
 ## Обо мне
 
-Разрабатываю и довожу до прода полнофункциональные платформы: SaaS, B2B-аналитику реального времени, AI-агентов и микросервисные системы. Фокус — чистая архитектура, идемпотентность, надёжность и скорость вывода продукта на рынок.
+Разрабатываю и довожу до прода полнофункциональные платформы: SaaS, B2B-аналитику реального времени, AI-агентов, микросервисные системы и системы компьютерного зрения. Стек: Node.js (NestJS), Python (CV, скрейпинг, аналитика) и 1С (интеграции, КЭДО). Фокус — чистая архитектура, идемпотентность, надёжность и скорость вывода продукта на рынок.
 
 ---
 
 ## 🚀 Проекты
 
-| Проект | Стек | О чём | Демо |
+| Проект | Стек | О чём | Статус |
 |---|---|---|---|
-| **JobScout** — AI-поиск работы | Django, Python, краулеры | Мониторит Telegram/VK/HH, ловит вакансии по фразам «ищем», «открыта позиция» | [job-scout-agent04072026.vercel.app](https://job-scout-agent04072026.vercel.app) |
+| **VisionCore** — видеоаналитика и ритейл-аудит | Python, InsightFace, OpenCV, PostgreSQL (pgvector) | Компьютерное зрение: распознавание лиц (мультиракурс), позывные, учёт визитов, ANPR-парковка, сверка касс с 1С | ✅ Этап 1 (MVP) |
+| **КЭДО** — кадровый электронный документооборот | 1С:ЗУП, ЭЦП (E-IMZO) | Кадровый документооборот + личный кабинет сотрудника (ESS), задел под On-Premise | 🚧 в работе |
+| **Ijara** — аренда жилья | NestJS, Next.js, Prisma, PostgreSQL, Redis, AI | Мобильное + веб приложение аренды квартир с AI-агентами | 🟢 live |
+| **JobScout** — AI-поиск работы | Django, Python, краулеры | Мониторит Telegram/VK/HH, ловит вакансии по фразам «ищем», «открыта позиция» | 🟢 [live](https://job-scout-agent04072026.vercel.app) |
 | **BotRent** — аренда Telegram-ботов | Next.js 14, NestJS 10, Prisma, PostgreSQL, Redis | Платформа создания, управления и монетизации ботов | скоро |
 | **SaaS-фундамент** (multi-tenant) | микросервисы, billing, auth, notifications | Production-ready основа для SaaS | скоро |
 | **CyberSport Analytics** — B2B | real-time, ClickHouse, WebSockets | Предиктивная аналитика, живые линии и AI-скан драфтов (Dota 2 / CS2) | скоро |
@@ -30,10 +33,17 @@ _Полный список — во вкладке Repositories._
 
 ## 🛠️ Стек
 
-**Backend:** Node.js · NestJS · TypeScript · микросервисы · RabbitMQ · gRPC · WebSockets
+**Backend:** Node.js · NestJS · TypeScript · Python · 1С · микросервисы · RabbitMQ · gRPC · WebSockets
+**Computer Vision:** Python · InsightFace · OpenCV · PostgreSQL (pgvector) · ANPR (PaddleOCR)
 **Данные:** PostgreSQL · MongoDB · Redis · ClickHouse
 **Инфраструктура:** Docker · Kubernetes · Helm
-**Домены:** платежи, SaaS, real-time аналитика, Telegram-боты, AI-агенты
+**Домены:** платежи, SaaS, real-time аналитика, Telegram-боты, AI-агенты, видеоаналитика, 1С-интеграции, КЭДО
+
+---
+
+## 🔭 В планах
+
+- **Ритейл-аудит (VisionCore, этап 5–6)**: быстрая проверка «проблемных» 15–20 SKU в конце смены — сверка кассовых операций с видеоаналитикой (1С + Python).
 
 ---
 
